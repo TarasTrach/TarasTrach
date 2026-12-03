@@ -32,6 +32,7 @@
 
 ## Own projects
 
+- **[nexus-digest](https://github.com/TarasTrach/nexus-digest)**: a Telegram news digest pipeline (NestJS, Prisma, PostgreSQL with pgvector, BullMQ, Gemini and Claude). It ingests channels, removes ads and duplicates, ranks stories and writes a daily digest. Includes a read-only MCP server with four tools, tested through a real MCP client.
 - **CRM for a small services team** (NestJS, Next.js, PostgreSQL, Telegram bot and Mini App). Replaced a legacy system. The public service is isolated by network policy, a host firewall and hardened containers.
 - **AI mail-triage service** with a prompt-injection-resistant design: untrusted text in tagged blocks, tool-less model calls, a fail-closed JSON contract and sandboxed attachment processing.
 - **Home server** on Debian and Docker Compose: 23 containers, VPN-only access, passkey single sign-on, push-to-deploy on a self-hosted runner.
